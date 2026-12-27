@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#17151d">
+  <title>LOW SUN — The Glass Meridian</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Low Sun home"><span class="sunmark">◒</span> LOW SUN <i>FIELD NOTES / 03</i></a>
+      <div class="top-right"><span class="chapter">CHAPTER 04 <b>·</b> THE GLASS MERIDIAN</span><button id="soundBtn" class="icon-btn" aria-label="Toggle sound" title="Toggle sound">♫ <span>SOUND</span></button></div>
+    </header>
+    <section class="game-frame" aria-label="The Glass Meridian game">
+      <canvas id="game" width="1200" height="675" aria-label="Platform game. Use arrows or A and D to move, space to jump, and E to shift the sun. Collect three sun shards and reach the gate."></canvas>
+      <div class="hud" id="hud">
+        <div class="objective"><span class="eyebrow">FIELD OBJECTIVE</span><strong>Wake the Meridian</strong><span class="objective-sub">Gather the three lost sun-shards.</span></div>
+        <div class="shard-count"><span class="eyebrow">SHARDS</span><strong id="shardCount">0 <small>/ 3</small></strong><div class="shard-dots"><i></i><i></i><i></i></div></div>
+        <div class="charge"><div class="charge-label"><span class="eyebrow">ECLIPSE CHARGE</span><span id="chargeText">READY</span></div><div class="charge-track"><span id="chargeFill"></span></div><span class="charge-help">E  /  SHIFT THE SUN</span></div>
+      </div>
+      <div class="toast" id="toast" aria-live="polite"></div>
+      <div class="screen-card" id="intro">
+        <div class="card-kicker"><span></span> A NEW EXPEDITION <span></span></div>
+        <h1>THE GLASS<br><em>MERIDIAN</em></h1>
+        <p>At the edge of the salt basin, the sun has forgotten its way home. Find the shards. Bring the horizon back.</p>
+        <div class="new-mechanic"><div class="sun-icon">◒</div><div><b>NEW MECHANIC <span>01</span></b><small>Shift into eclipse to reveal solid shadow-bridges. Your charge is fleeting.</small></div></div>
+        <button id="startBtn" class="primary-btn">BEGIN THE CROSSING <span>→</span></button>
+        <div class="controls-note">MOVE <b>A / D</b> <b>← →</b><i></i> JUMP <b>SPACE</b><i></i> ECLIPSE <b>E</b></div>
+      </div>
+      <div class="screen-card result-card hidden" id="result">
+        <div class="card-kicker"><span></span> MERIDIAN RESTORED <span></span></div>
+        <h2 id="resultTitle">THE DAY<br><em>RETURNS</em></h2>
+        <p id="resultCopy">The salt basin remembers the sun.</p>
+        <button id="againBtn" class="primary-btn">WALK IT AGAIN <span>↻</span></button>
+      </div>
+      <div class="bottom-hint"><span>THE SALT BASIN</span><span>35° 12′ N &nbsp;·&nbsp; 04° 09′ E</span><span>ESC &nbsp; PAUSE</span></div>
+    </section>
+    <footer><span>LOW SUN <b>—</b> AN EXPERIMENT IN LIGHT & DISTANCE</span><span>CHARGE THE DARK. CROSS THE IMPOSSIBLE.</span></footer>
+    <div class="touch-controls" aria-label="Touch controls"><button data-action="left" aria-label="Move left">←</button><button data-action="right" aria-label="Move right">→</button><button data-action="jump" class="jump-touch" aria-label="Jump">JUMP</button><button data-action="eclipse" class="eclipse-touch" aria-label="Shift the sun">◒</button></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
