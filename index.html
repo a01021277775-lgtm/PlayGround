@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#17182a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='19' fill='%23ffb477'/%3E%3Cpath d='M4 35h56' stroke='%23ffb477' stroke-width='4'/%3E%3C/svg%3E">
+<title>DUSKLINE — The last light</title>
+<style>
+:root{color-scheme:dark;--ink:#f7e9d0;--muted:#b9a7a5;--hot:#ff9b62;--violet:#a6a4ff}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#17182a;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;touch-action:none}body{display:grid;place-items:center}.game-shell{position:relative;width:min(100vw,1280px);height:min(100vh,800px);aspect-ratio:16/10;overflow:hidden;background:#211e34;box-shadow:0 24px 90px #070713aa}canvas{display:block;width:100%;height:100%;image-rendering:pixelated}.topbar{position:absolute;inset:0 0 auto;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;padding:20px 24px;pointer-events:none}.brand{display:flex;gap:12px;align-items:center;text-shadow:0 2px 8px #1118}.sunmark{width:28px;height:28px;border-radius:50%;background:#ffb477;box-shadow:0 0 24px #ff8e5c88;position:relative}.sunmark:after{content:"";position:absolute;left:-6px;right:-6px;height:2px;top:14px;background:#ffb477}.brand strong{font-size:13px;letter-spacing:.2em}.brand small{display:block;color:#d4bbb5;font-size:10px;letter-spacing:.17em;margin-top:3px}.hud{display:flex;gap:10px}.pill{border:1px solid #fff2;background:#18182cb8;padding:9px 13px;border-radius:999px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(8px)}.pill b{color:#ffd29b;margin-left:6px}.sun-pill{display:flex;align-items:center;gap:8px}.sun-dot{width:8px;height:8px;border-radius:50%;background:#ffb477;box-shadow:0 0 10px #ffb477}.overlay{position:absolute;inset:0;display:grid;place-items:center;z-index:4;background:linear-gradient(180deg,#13152455,#151526bb);padding:24px}.card{width:min(490px,94vw);padding:36px 38px 30px;background:linear-gradient(145deg,#29283cF2,#1c1c30F2);border:1px solid #f5dfc533;border-radius:18px;box-shadow:0 30px 90px #08091488;text-align:left}.eyebrow{font-size:10px;letter-spacing:.28em;color:#ffb477;text-transform:uppercase}.card h1{font-size:clamp(38px,7vw,62px);line-height:.9;letter-spacing:-.065em;margin:15px 0 16px}.card h1 span{display:block;color:#ffb477;font-size:.57em;letter-spacing:.11em;margin-top:9px}.card p{color:#d0c3c1;font-size:14px;line-height:1.6;margin:0 0 20px}.rule{height:1px;background:#fff2;margin:22px 0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:9px 18px;font-size:11px;color:#c9bdc0}.controls b{display:inline-grid;place-items:center;min-width:24px;height:23px;margin-right:6px;padding:0 6px;border:1px solid #fff3;border-radius:6px;color:#f8e9d1;font-size:10px}.button{appearance:none;border:0;background:#ffad75;color:#241e2a;padding:14px 18px;width:100%;border-radius:8px;font-weight:850;font-size:12px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;box-shadow:0 7px 22px #ff91553d;transition:.18s transform,.18s filter}.button:hover{transform:translateY(-2px);filter:brightness(1.08)}.footnote{font-size:10px;color:#ab9ca6;text-align:center;margin-top:13px}.toast{position:absolute;z-index:3;top:80px;left:50%;transform:translateX(-50%);padding:9px 14px;border:1px solid #ffffff24;background:#1a1b30c9;border-radius:999px;font-size:11px;letter-spacing:.07em;color:#ffdab2;opacity:0;transition:opacity .25s;pointer-events:none;white-space:nowrap}.toast.show{opacity:1}.progress{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);width:min(320px,45vw);z-index:2;text-align:center;color:#f2d4b8;font-size:9px;letter-spacing:.22em;text-transform:uppercase;text-shadow:0 2px 6px #161526}.meter{height:3px;background:#ffffff35;border-radius:8px;margin-top:7px;overflow:hidden}.meter i{height:100%;display:block;width:0;background:#ffbd83;box-shadow:0 0 10px #ffb477;transition:width .2s}.mobile-controls{display:none;position:absolute;z-index:3;inset:auto 15px 18px;justify-content:space-between;align-items:flex-end;pointer-events:none}.mobile-controls div{display:flex;gap:10px}.touch{pointer-events:auto;border:1px solid #ffffff55;background:#1c1c31aa;color:#fff4e8;width:54px;height:54px;border-radius:50%;font-size:19px;backdrop-filter:blur(4px);touch-action:none}.touch.action{width:64px;height:64px;background:#ffae7580;border-color:#ffd0a3aa}.hidden{display:none!important}@media(max-width:700px){.topbar{padding:12px}.brand strong{font-size:10px}.brand small{font-size:8px}.sunmark{width:21px;height:21px}.sunmark:after{top:10px}.pill{font-size:9px;padding:8px}.card{padding:27px 24px}.card p{font-size:13px}.mobile-controls{display:flex}.progress{bottom:94px}.game-shell{aspect-ratio:auto;width:100vw;height:100dvh}.hud{gap:5px}}@media(hover:none){.mobile-controls{display:flex}}
+</style>
+</head>
+<body>
+<main class="game-shell" aria-label="Duskline platform game">
+<canvas id="game" width="960" height="600" aria-label="Duskline game area"></canvas>
+<header class="topbar"><div class="brand"><i class="sunmark"></i><div><strong>DUSKLINE</strong><small>THE LAST LIGHT</small></div></div><div class="hud"><div class="pill sun-pill"><i class="sun-dot" id="sunDot"></i><span id="phaseText">GOLDEN HOUR</span></div><div class="pill">EMBER <b id="count">0 / 3</b></div></div></header>
+<div class="toast" id="toast">SHADOW BRIDGE REVEALED</div>
+<div class="progress" id="progress">DISTANCE TO THE BEACON<div class="meter"><i id="meter"></i></div></div>
+<div class="mobile-controls"><div><button class="touch" data-key="left" aria-label="Move left">←</button><button class="touch" data-key="right" aria-label="Move right">→</button></div><div><button class="touch" data-key="phase" aria-label="Switch light phase">◐</button><button class="touch action" data-key="jump" aria-label="Jump">↑</button></div></div>
+<section class="overlay" id="overlay"><article class="card" id="card"><div class="eyebrow">A small journey through the long dusk</div><h1>THE SUN<br>IS SETTING<span>DON'T LET IT</span></h1><p>Cross the Saltglass Flats before the last light fades. Gather the three embers and reach the beacon. The path is not always where the light falls.</p><div class="rule"></div><div class="controls"><div><b>A / D</b> move</div><div><b>SPACE</b> jump</div><div><b>X</b> shift the sun</div><div><b>R</b> restart</div></div><p style="margin:17px 0 0;color:#ffbf91;font-size:12px">New trick: <b>Sunshift</b> reveals solid shadow bridges. Time your crossings between phases.</p><div class="rule"></div><button class="button" id="start">STEP INTO THE DUSK&nbsp; →</button><div class="footnote">A / D or ← / → to walk · Tap ◐ to Sunshift · Checkpoints save your embers</div></article></section>
+</main>
+<script>
+(()=>{'use strict';
+const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
+const W=960,H=600,worldW=2860,groundY=516;
+const ui={overlay:document.getElementById('overlay'),start:document.getElementById('start'),count:document.getElementById('count'),phase:document.getElementById('phaseText'),dot:document.getElementById('sunDot'),toast:document.getElementById('toast'),meter:document.getElementById('meter'),progress:document.getElementById('progress')};
+let running=false,won=false,phase=0,camera=0,toastTimer=0,last=0,elapsed=0,keys={},jumpQueued=false,phaseQueued=false,loopToken=0;
+const player={x:72,y:440,w:26,h:42,vx:0,vy:0,grounded:false,facing:1,invuln:0};
+const solids=[
+ {x:0,y:516,w:330,h:100},{x:390,y:516,w:260,h:100},{x:710,y:516,w:300,h:100},{x:1070,y:516,w:250,h:100},{x:1380,y:516,w:280,h:100},{x:1720,y:516,w:300,h:100},{x:2080,y:516,w:280,h:100},{x:2420,y:516,w:440,h:100},
+ {x:205,y:435,w:95,h:16},{x:455,y:424,w:92,h:16},{x:570,y:378,w:94,h:16},{x:768,y:425,w:98,h:16},{x:915,y:365,w:110,h:16},{x:1130,y:425,w:100,h:16},{x:1260,y:382,w:86,h:16},{x:1488,y:425,w:98,h:16},{x:1600,y:374,w:100,h:16},{x:1810,y:420,w:100,h:16},{x:1940,y:365,w:92,h:16},{x:2160,y:422,w:100,h:16},{x:2300,y:374,w:100,h:16},{x:2530,y:422,w:105,h:16}
+];
+const shadows=[{x:320,y:472,w:92,h:13},{x:650,y:465,w:90,h:13},{x:1000,y:465,w:88,h:13},{x:1320,y:457,w:90,h:13},{x:1660,y:462,w:90,h:13},{x:2010,y:460,w:92,h:13},{x:2360,y:458,w:92,h:13}];
+const embers=[{x:602,y:340,taken:false},{x:1515,y:386,taken:false},{x:2223,y:383,taken:false}];
+const hazards=[{x:827,y:500,w:45,h:16},{x:1170,y:500,w:54,h:16},{x:1858,y:500,w:58,h:16},{x:2480,y:500,w:62,h:16}];
+const checkpoints=[{x:980,active:false},{x:1965,active:false}];
+const exit={x:2762,y:408,w:36,h:108};
+const dust=Array.from({length:75},(_,i)=>({x:(i*173+59)%worldW,y:60+(i*83)%390,r:.6+(i%4)*.35,a:.18+(i%5)*.07}));
+function isSolid(p){return !p.shadow||phase===1}
+function allSolids(){return solids.concat(phase===1?shadows:[])}
+function showToast(text){ui.toast.textContent=text;ui.toast.classList.add('show');toastTimer=1.5}
+function setPhase(){phase=1-phase;ui.phase.textContent=phase?'SHADOW HOUR':'GOLDEN HOUR';ui.dot.style.background=phase?'#aaa8ff':'#ffb477';ui.dot.style.boxShadow=phase?'0 0 10px #aaa8ff':'0 0 10px #ffb477';showToast(phase?'SHADOW BRIDGES REVEALED':'THE LIGHT RETURNS')}
+function reset(){player.x=72;player.y=440;player.vx=player.vy=0;camera=0;phase=0;won=false;running=true;elapsed=0;embers.forEach(e=>e.taken=false);checkpoints.forEach(c=>c.active=false);ui.count.textContent='0 / 3';ui.phase.textContent='GOLDEN HOUR';ui.dot.style.background='#ffb477';ui.dot.style.boxShadow='0 0 10px #ffb477';document.querySelector('.eyebrow').textContent='A small journey through the long dusk';document.querySelector('.card h1').innerHTML='THE SUN<br>IS SETTING<span>DON\'T LET IT</span>';document.querySelector('.card p').textContent='Cross the Saltglass Flats before the last light fades. Gather the three embers and reach the beacon. The path is not always where the light falls.';document.querySelector('.card .controls').classList.remove('hidden');document.querySelector('.card p[style]').classList.remove('hidden');ui.start.textContent='STEP INTO THE DUSK  →';ui.overlay.classList.add('hidden');last=performance.now();const token=++loopToken;requestAnimationFrame(now=>loop(now,token))}
+ui.start.addEventListener('click',reset);
+addEventListener('keydown',e=>{const k=e.key.toLowerCase();if([' ','arrowup','arrowdown','arrowleft','arrowright'].includes(k))e.preventDefault();if(k===' '||k==='arrowup'||k==='w'){if(!keys[k])jumpQueued=true}if(k==='x'||k==='shift'){if(!keys[k])phaseQueued=true}if(k==='r'&&running)reset();keys[k]=true});
+addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
+document.querySelectorAll('.touch').forEach(b=>{const k=b.dataset.key;const down=e=>{e.preventDefault();if(k==='jump')jumpQueued=true;else if(k==='phase')phaseQueued=true;else keys[k]=true};const up=e=>{e.preventDefault();if(k==='left'||k==='right')keys[k]=false};b.addEventListener('pointerdown',down);b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);b.addEventListener('pointerleave',up)});
+function overlap(a,b){return a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y}
+function die(){if(player.invuln>0)return;player.invuln=1.1;let cp=checkpoints.filter(c=>c.active).at(-1);player.x=cp?cp.x:72;player.y=440;player.vx=player.vy=0;showToast('THE SALT TAKES YOU — BACK TO THE MARKER')}
+function update(dt){elapsed+=dt;if(toastTimer>0){toastTimer-=dt;if(toastTimer<=0)ui.toast.classList.remove('show')}player.invuln=Math.max(0,player.invuln-dt);
+ if(phaseQueued){setPhase();phaseQueued=false}const left=keys.a||keys.arrowleft||keys.left,right=keys.d||keys.arrowright||keys.right;
+ let axis=(right?1:0)-(left?1:0);if(axis){player.vx+=axis*1500*dt;player.facing=axis}else player.vx*=Math.pow(.001,dt);player.vx=Math.max(-260,Math.min(260,player.vx));
+ if(jumpQueued&&player.grounded){player.vy=-520;player.grounded=false}jumpQueued=false;player.vy=Math.min(900,player.vy+1450*dt);
+ const colliders=allSolids();player.x+=player.vx*dt;
+ for(const s of colliders){if(overlap(player,s)){if(player.vx>0)player.x=s.x-player.w;else if(player.vx<0)player.x=s.x+s.w;player.vx=0}}
+ player.y+=player.vy*dt;player.grounded=false;
+ for(const s of colliders){if(overlap(player,s)){if(player.vy>0){player.y=s.y-player.h;player.grounded=true}else if(player.vy<0)player.y=s.y+s.h;player.vy=0}}
+ player.x=Math.max(0,Math.min(worldW-player.w,player.x));
+ if(player.y>H+90)die();for(const h of hazards){if(overlap(player,{x:h.x,y:h.y-12,w:h.w,h:h.h+12}))die()}
+ for(const e of embers){if(!e.taken&&Math.abs((player.x+player.w/2)-e.x)<30&&Math.abs((player.y+player.h/2)-e.y)<38){e.taken=true;ui.count.textContent=`${embers.filter(q=>q.taken).length} / 3`;showToast('EMBER GATHERED · THE BEACON REMEMBERS')}}
+ checkpoints.forEach(c=>{if(!c.active&&player.x+player.w>c.x){c.active=true;showToast('WAYMARK LIT · CHECKPOINT SAVED')}});
+ if(overlap(player,exit)){if(embers.every(e=>e.taken)){won=true;running=false;ui.overlay.classList.remove('hidden');document.querySelector('.eyebrow').textContent='The long dusk belongs to you';document.querySelector('.card h1').innerHTML='LIGHT<br>KEPT<span>THE BEACON ANSWERS</span>';document.querySelector('.card p').textContent=`You carried every ember through the Saltglass Flats in ${elapsed.toFixed(1)} seconds. The night can wait a little longer.`;document.querySelector('.card .controls').classList.add('hidden');document.querySelector('.card p[style]').classList.add('hidden');ui.start.textContent='WALK THE DUSK AGAIN  →'}else showToast('THE BEACON NEEDS ALL THREE EMBERS')}
+ camera=Math.max(0,Math.min(worldW-W,player.x-W*.36));ui.meter.style.width=`${Math.max(0,Math.min(100,(player.x/(exit.x))*100))}%`;
+}
+function polygon(points,fill){ctx.fillStyle=fill;ctx.beginPath();ctx.moveTo(points[0][0],points[0][1]);for(let i=1;i<points.length;i++)ctx.lineTo(points[i][0],points[i][1]);ctx.closePath();ctx.fill()}
+function draw(){
+ const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,'#292747');sky.addColorStop(.46,'#694360');sky.addColorStop(.73,'#dc795d');sky.addColorStop(1,'#f1ae72');ctx.fillStyle=sky;ctx.fillRect(0,0,W,H);
+ // late sun and atmospheric rings
+ const sx=770-camera*.12,sy=185;let glow=ctx.createRadialGradient(sx,sy,15,sx,sy,225);glow.addColorStop(0,'#ffb77a48');glow.addColorStop(1,'#ff9b6200');ctx.fillStyle=glow;ctx.fillRect(sx-230,0,460,440);
+ ctx.save();ctx.beginPath();ctx.arc(sx,sy,54,0,Math.PI*2);ctx.clip();ctx.fillStyle='#ffbd7d';ctx.fillRect(sx-56,sy-56,112,112);ctx.fillStyle='#df8e70';for(let i=0;i<6;i++)ctx.fillRect(sx-58,sy-28+i*17,116,5);ctx.restore();
+ // distant ridges parallax
+ ctx.save();ctx.translate(-camera*.18,0);polygon([[-200,390],[0,307],[115,366],[245,276],[385,367],[520,300],[674,377],[825,286],[1000,371],[1170,304],[1340,386],[1500,310],[1680,380],[1840,288],[2020,382],[2220,300],[2410,374],[2610,286],[2810,380],[3010,295],[3220,390],[3220,570],[-200,570]],'#4b3b56');ctx.restore();
+ ctx.save();ctx.translate(-camera*.36,0);polygon([[-100,448],[80,376],[226,437],[400,349],[555,437],[730,370],[890,455],[1060,362],[1230,435],[1415,350],[1600,453],[1780,371],[1960,442],[2140,356],[2330,454],[2510,372],[2700,448],[2880,360],[3100,453],[3300,375],[3400,510],[-100,560]],'#754c5a');ctx.restore();
+ for(const d of dust){const x=(d.x-camera*.48+worldW*2)%worldW;if(x<W){ctx.globalAlpha=d.a;ctx.fillStyle='#ffe2bd';ctx.fillRect(x,d.y,d.r,d.r)}}ctx.globalAlpha=1;
+ // foreground world
+ ctx.save();ctx.translate(-camera,0);
+ for(const s of solids){ctx.fillStyle='#41364b';ctx.fillRect(s.x,s.y,s.w,s.h);ctx.fillStyle='#e49a70';ctx.fillRect(s.x,s.y,s.w,5);ctx.fillStyle='#55404d';for(let x=s.x+8;x<s.x+s.w-4;x+=28){ctx.fillRect(x,s.y+15,13,2);ctx.fillRect(x+7,s.y+34,8,2)}if(s.y>=516){polygon([[s.x,s.y+7],[s.x+14,s.y+7],[s.x+29,s.y+26],[s.x+39,s.y+26],[s.x+54,s.y+7],[s.x+68,s.y+7],[s.x+79,s.y+20],[s.x+92,s.y+20],[s.x+104,s.y+7],[s.x+118,s.y+7],[s.x+132,s.y+35],[s.x+145,s.y+35],[s.x+160,s.y+7],[s.x+174,s.y+7],[s.x+188,s.y+25],[s.x+202,s.y+25],[s.x+214,s.y+7],[s.x+s.w,s.y+7],[s.x+s.w,s.y+42],[s.x,s.y+42]],'#514050')}}
+ for(const s of shadows){let active=phase===1;ctx.save();ctx.globalAlpha=active?.92:.28;ctx.shadowBlur=active?16:0;ctx.shadowColor='#aaa8ff';ctx.fillStyle=active?'#b9b4ff':'#b9b4ff';ctx.fillRect(s.x,s.y,s.w,s.h);ctx.shadowBlur=0;ctx.fillStyle='#f8eeff';ctx.fillRect(s.x+3,s.y+2,s.w-6,2);ctx.setLineDash([5,6]);ctx.strokeStyle='#e5dcff';ctx.strokeRect(s.x,s.y,s.w,s.h);ctx.setLineDash([]);ctx.restore()}
+ // hazards, saltglass teeth
+ hazards.forEach(h=>{polygon([[h.x,h.y],[h.x+7,h.y-14],[h.x+13,h.y],[h.x+22,h.y-19],[h.x+30,h.y],[h.x+39,h.y-13],[h.x+h.w,h.y]],'#dd846f');ctx.strokeStyle='#ffd2a2';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(h.x+7,h.y-12);ctx.lineTo(h.x+11,h.y-2);ctx.moveTo(h.x+22,h.y-16);ctx.lineTo(h.x+25,h.y-3);ctx.stroke()});
+ // waymarks
+ checkpoints.forEach(c=>{ctx.fillStyle=c.active?'#ffd19d':'#997578';ctx.fillRect(c.x,464,5,52);ctx.fillStyle=c.active?'#fff0c8':'#d69682';polygon([[c.x-10,467],[c.x+2,450],[c.x+15,467]]);if(c.active){ctx.globalAlpha=.25;ctx.fillStyle='#ffd19d';ctx.beginPath();ctx.arc(c.x+2,458,22,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1}});
+ // embers hover
+ embers.forEach((e,i)=>{if(e.taken)return;const bob=Math.sin(elapsed*3+i*1.7)*5;ctx.save();ctx.translate(e.x,e.y+bob);ctx.rotate(elapsed*.65+i);ctx.shadowBlur=22;ctx.shadowColor='#ffd38a';ctx.fillStyle='#ffe1a0';polygon([[-3,-10],[4,-5],[6,2],[0,9],[-6,3],[-5,-4]]);ctx.shadowBlur=0;ctx.strokeStyle='#fff0c8';ctx.lineWidth=1;ctx.strokeRect(-2,-4,4,8);ctx.restore();ctx.globalAlpha=.18;ctx.fillStyle='#ffd38a';ctx.beginPath();ctx.arc(e.x,e.y+bob,19,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1});
+ // beacon
+ ctx.fillStyle='#ad7b71';ctx.fillRect(exit.x+12,exit.y+36,12,72);polygon([[exit.x+4,exit.y+40],[exit.x+18,exit.y],[exit.x+32,exit.y+40]]);ctx.fillStyle='#ffd293';ctx.beginPath();ctx.arc(exit.x+18,exit.y+24,7,0,Math.PI*2);ctx.fill();ctx.globalAlpha=.35+Math.sin(elapsed*3)*.1;ctx.fillStyle='#ffd293';ctx.beginPath();ctx.arc(exit.x+18,exit.y+24,29,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;polygon([[exit.x+2,exit.y+55],[exit.x+18,exit.y+32],[exit.x+34,exit.y+55]],'#ffe0a2');
+ // player shadow and little traveler
+ ctx.globalAlpha=.23;ctx.fillStyle='#191626';ctx.beginPath();ctx.ellipse(player.x+13,player.y+42,16,5,0,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
+ if(!(player.invuln>0&&Math.floor(elapsed*14)%2===0)){let px=player.x,py=player.y;ctx.save();ctx.translate(px+13,py);if(player.facing<0)ctx.scale(-1,1);ctx.fillStyle='#252337';ctx.fillRect(-8,29,7,13);ctx.fillRect(3,29,7,13);ctx.fillStyle='#f3bd8e';ctx.beginPath();ctx.arc(0,11,10,0,Math.PI*2);ctx.fill();ctx.fillStyle='#bd755f';polygon([[-12,14],[-9,31],[0,37],[12,31],[8,14],[1,19]]);ctx.fillStyle='#30283c';ctx.fillRect(-10,9,20,5);ctx.fillRect(-7,1,16,5);ctx.fillStyle='#fff0d6';ctx.fillRect(4,11,2,2);ctx.strokeStyle='#ffcf99';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-6,40);ctx.lineTo(-8,42);ctx.moveTo(6,40);ctx.lineTo(8,42);ctx.stroke();ctx.restore()}
+ ctx.restore();
+ // vignette and subtle scanline texture
+ const v=ctx.createRadialGradient(W/2,H*.45,150,W/2,H*.45,650);v.addColorStop(0,'#160f2000');v.addColorStop(1,'#100f1c55');ctx.fillStyle=v;ctx.fillRect(0,0,W,H);
+}
+function loop(now,token){if(!running||token!==loopToken)return;const dt=Math.min(.033,(now-last)/1000||.016);last=now;update(dt);draw();if(running)requestAnimationFrame(t=>loop(t,token))}
+// Quiet animated title scene; the game begins on a deliberate click/tap.
+function attract(){if(running)return;elapsed+=.016;draw();requestAnimationFrame(attract)}
+requestAnimationFrame(attract);
+})();
+</script>
+</body>
+</html>
